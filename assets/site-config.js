@@ -1,22 +1,22 @@
 /* Replace null with a URL/path when a resource is ready. No build step needed. */
 window.GEOMEM_CONFIG = {
   authors: [
-    { name: 'Qinfan Zhang', affiliation: '1,5', marker: '†' },
-    { name: 'Yifan Luo', affiliation: '2,5', marker: '†' },
+    { name: 'Qinfan Zhang', affiliation: '1,3', marker: '†' },
+    { name: 'Yifan Luo', affiliation: '2,3', marker: '†' },
     { name: 'Haoyuan Shi', affiliation: '3,5' },
-    { name: 'Guanlin Liu', affiliation: '4,5' },
-    { name: 'Han Dong', affiliation: '5' },
+    { name: 'Guanlin Liu', affiliation: '3,4' },
+    { name: 'Han Dong', affiliation: '3' },
     { name: 'Haozhe Shan', affiliation: '6' },
-    { name: 'Yong Dai', affiliation: '5' },
-    { name: 'Xiancong Ren', affiliation: '5', marker: '‡' },
-    { name: 'Xiaozhu Ju', affiliation: '5', marker: '✉' }
+    { name: 'Yong Dai', affiliation: '3' },
+    { name: 'Xiancong Ren', affiliation: '3', marker: '‡' },
+    { name: 'Xiaozhu Ju', affiliation: '3', marker: '✉' }
   ],
   affiliations: [
     { id: '1', name: 'Beihang University' },
     { id: '2', name: 'Renmin University of China' },
-    { id: '3', name: 'University of Science and Technology of China' },
+    { id: '3', name: 'Beijing Innovation Center of Humanoid Robotics' },
     { id: '4', name: 'The Chinese University of Hong Kong, Shenzhen' },
-    { id: '5', name: 'Beijing Innovation Center of Humanoid Robotic' },
+    { id: '5', name: 'University of Science and Technology of China' },
     { id: '6', name: 'Fudan University' }
   ],
   links: { arxiv: 'https://arxiv.org/abs/2610.29866', code: 'https://github.com/GeoMem-VLA/GeoMem-VLA', huggingface: 'https://huggingface.co/rxc205/GEOMEM-VLA' },
